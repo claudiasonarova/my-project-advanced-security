@@ -1,0 +1,6 @@
+projectKey=my-project-advanced-security
+serverUrl=http://localhost:20254
+serverVersion=2025.4.1.111832
+dashboardUrl=http://localhost:20254/dashboard?id=my-project-advanced-security
+ceTaskId=0ca7ddc5-8b09-41b2-8aef-f9100f23fbb9
+ceTaskUrl=http://localhost:20254/api/ce/task?id=0ca7ddc5-8b09-41b2-8aef-f9100f23fbb9
